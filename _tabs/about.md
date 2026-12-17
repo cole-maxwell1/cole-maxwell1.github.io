@@ -4,9 +4,10 @@ icon: fas fa-info-circle
 order: 4
 ---
 # 👋 Hi, I’m Cole
-- 📍 Mankato, Minnesota
+- 📍 Sioux Falls, South Dakota
 - 🎓 University of Minnesota, Morris
-- 🌱 I’m currently learning: ![Go logo](https://go.dev/blog/go-brand/Go-Logo/PNG/Go-Logo_Aqua.png){:height="36px" width="36px"}
   
-Hi my name is Cole and I am a growing software engineer. I am currently studying Computer Science at the University of Minnesota, Morris.
+Hi, I'm Cole. I have been a professional software developer since 2023, specializing in enterprise system modernization and open-source technologies.
+
+At the heart of every business are people, and I believe technology should make their lives better. My approach focuses on building upon existing foundations, reducing unnecessary complexity, and delivering reliable, maintainable software that empowers people and helps businesses thrive over the long term.
 
